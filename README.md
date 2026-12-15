@@ -13,4 +13,4 @@ A collection of my ANSI SQL / MySQL solutions for problems from the LeetCode SQL
 - [`sql_50_solutions.sql`](./sql_50_solutions.sql) — Curated accepted solutions organized by topic (continuously updated).
 
 ## Profile
-- **LeetCode:** https://leetcode.com/u/YOUR_USERNAME/
+- **LeetCode:** https://leetcode.com/u/Saket_kumar_28/
